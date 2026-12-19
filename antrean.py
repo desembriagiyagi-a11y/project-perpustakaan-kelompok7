@@ -1,3 +1,4 @@
+#Tahap 4 — Queue (Antrean)
 from collections import deque
 from riwayat import catat_riwayat
 from undo import kosongkan_undo
